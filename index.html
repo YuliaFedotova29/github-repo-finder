@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Repository Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <section class="search">
+
+            <input
+                id="searchInput"
+                class="search__input"
+                type="text"
+                placeholder="Введите название репозитория"
+                autocomplete="off"
+            >
+
+            <ul
+                id="autocomplete"
+                class="autocomplete"
+            ></ul>
+
+        </section>
+
+        <section
+            id="repositories"
+            class="repositories"
+        ></section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

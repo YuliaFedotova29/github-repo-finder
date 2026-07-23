@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #c4c4c4;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.app {
+    width: 661px;
+}
+
+.search {
+    position: relative;
+}
+
+.search__input {
+    width: 100%;
+    height: 61px;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    line-height: 56px;
+    background: #ffffff;
+}
+
+.autocomplete {
+    list-style: none;
+    display: none;
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 100%;
+    z-index: 10;
+}
+
+.autocomplete.active {
+    display: block;
+}
+
+.autocomplete li {
+    height: 44px;
+    border: 2px solid #000;
+    border-top: none;
+    padding: 4px 13px;
+    font-size: 30px;
+    line-height: 35px;
+    cursor: pointer;
+    background: #e3e3e3;
+    user-select: none;
+}
+
+.autocomplete li:hover {
+    background: #65cdf9;
+}
+
+.repositories {
+    margin-top: 45px;
+}
+
+.repository {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 101px;
+    padding: 8px 16px;
+    background: #e27beb;
+    border: 1px solid #000;
+}
+
+.repository:not(:last-child) {
+    border-bottom: none;
+}
+
+.repository__info {
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.repository__remove {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.repository__remove::before,
+.repository__remove::after {
+    content: "";
+    position: absolute;
+    left: 19px;
+    top: 2px;
+    width: 4px;
+    height: 38px;
+    background: #ff0000;
+}
+
+.repository__remove::before {
+    transform: rotate(45deg);
+}
+
+.repository__remove::after {
+    transform: rotate(-45deg);
+}
+
+.loading,
+.empty,
+.error {
+    border: 1px solid #000;
+    background: #ffffff;
+    padding: 20px;
+    font-size: 24px;
+}
+
+.error {
+    color: #c00000;
+}
+
